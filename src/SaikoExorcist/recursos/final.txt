@@ -1,0 +1,755 @@
+// EXORCIST ENDING: LIBERADA, v5: el demonio tiene cuerpo propio (arte/demonio); sale el sol, se deshace y ellos se abrazan. Estilo de los videos originales. Textos: español | inglés
+omitir ESC  omitir | ESC  skip
+franjas_no
+cuadros 30
+
+// ================= 1. atrapada en el círculo =================
+tapa negra 1
+escena 10 8 41.5 90
+// todo se carga al principio: sin tirones después
+copia yo FPSPLAYER/boy 5
+alumno demonio 5 b 0 0 0
+persona demonio demonio.sms1 1.65
+brasas demonio 0.5 0 0.9
+deshace demonio 1 0
+alumna elisa 0.11 0.62 2.3 0.40
+melena elisa 0.11 0.62 2.3
+ojos_blancos elisa 1
+alumna a1 0.66 0.45 0.6 0.58
+ojos_blancos a1 1
+alumno b1 5 b 0.06 0.55 0.50
+alumno b3 salida c 0.62 0.25 0.30
+alumno b4 salida a 0.08 0.60 0.62
+uniforme b1
+uniforme b3
+uniforme b4
+zapatos b1
+zapatos b3
+espera 0.2
+aspecto 0.98 1.14 0.34
+ambiente 0.045 0.075 0.40
+cielo_luz 0.42 0.56 1 0.85
+fondo retumbo.wav 0.5 0.5
+musica coro.wav 0.0 1
+suelo luz brillo.png 0 0.012 0 4.2 1 0.35 0.25
+cuchillo 1
+diario 0
+particulas ella 0
+ojos rojos
+emocion Crazy 0
+peso ella 1 0
+pon yo 1.15 0 -2.6 -24
+anim yo Locomotion 0
+valor yo speed 0
+pon ella 0 0 0 180
+anim ella Locomotion 0
+valor ella turn 0
+valor ella speed 0
+mira_max ella 40
+miraa ella yo 0.9
+mira_max yo 40
+miraa yo ella 0.9
+// el demonio está detrás de ella desde el principio: casi no se ve
+pon demonio 0 -1.35 0.55 180
+anim demonio Locomotion 0
+valor demonio speed 0
+deshace demonio 1 0
+aura au ella 0.40 0 0.8 1 1 0.07 0.03
+umbra so sombra_demonio.png 0 0 -0.12 172 1.5 1.5 0.75
+luz fuego 0 0.6 0 1 0.30 0.12 1.5 5
+luzp k1 -0.9 1.9 -2.6 1 0.95 0.88 2.2 8
+propio estallido.wav 0.5
+musica_vol 0.45 2.5
+// los dos y el círculo, desde un costado, atrás y arriba: la sombra de ella tiene cuernos y crece hacia él
+giro_cam -4
+enfoca ella Chest 2.6
+cam -1.9 2.15 -4.2 0.25 1.10 -0.6 48
+cam -1.5 2.00 -3.7 0.25 1.15 -0.7 45 2.8
+tapa negra 0 0.4
+espera 0.3
+umbra so 3.3 0.9 2.4
+aura au ella 0.75 2
+propio susurros.wav 0.45
+espera 0.5
+voz What are you doing-
+subella 2.4 ¿Qué estás haciendo? | What are you doing?
+espera 1.1
+// su cara; detrás de ella, en lo oscuro, se abren dos ojos
+pon demonio 0.34 -1.08 0.66 180
+cabeza demonio 12 0 12 0
+deshace demonio 0 0
+brasas demonio 0 0 0
+brasas demonio 0.7 1.0 1.4
+luzh k2 demonio Head 0.3 -0.5 0.9 1 0.25 0.16 0.9 2.2
+luzh k1 ella Head -0.22 0.10 1.2 1 0.95 0.88 1.5 3
+giro_cam 6
+enfoca ella Head 6
+camh ella Head -0.16 -0.04 0.66 38 0.07 0.09 0
+propio latido.wav 0.8
+espera 1.6
+// el cuchillo se le cae, igual que en el final original: la mano floja, la cámara que se aleja lento, cae derecho y queda en el suelo (sin sonido)
+luz k1
+luz k2
+luzp k1 -1.7 1.5 -2.1 1 0.95 0.88 2.2 6
+deshace demonio 1 0
+giro_cam -3
+enfoca no
+cam -1.50 1.12 -1.36 -0.26 0.70 0 38
+cam -1.72 1.16 -1.58 -0.24 0.64 0 39 1.9
+propio latido.wav 0.9
+espera 0.60
+suelta_cuchillo
+espera 1.15
+// le duele: se asoma la de verdad, y dos garras se le suben a los hombros
+pon demonio 0.36 -1.28 0.46 180
+mueve demonio 0.28 -1.15 0.38 180 1.6
+cabeza demonio 6 0 4 0
+cabeza demonio 14 4 20 1.8
+deshace demonio 0 0
+brasas demonio 0.8 0.5 1.1
+luzp k2 0.9 1.0 -1.0 1 0.34 0.24 2.4 4
+inclina demonio 0 0 0
+agarra demonio der ella RightUpperArm RightUpperArm 0 0.02 -0.30 -0.22 0 0.35 0.95 1 -1 0 0
+agarra demonio izq ella LeftUpperArm LeftUpperArm 0 -0.02 -0.30 -0.22 0 0.35 0.95 1 1 0 0
+puno demonio der 0.15
+puno demonio izq 0.15
+luzh k1 ella Head -0.22 0.10 1.2 1 0.95 0.88 1.7 4
+giro_cam -4
+enfoca ella Head 8
+camcara ella 1.10 -10 0.0 40 0 -0.04
+camcara ella 0.92 -14 0.0 38 2.4 -0.02
+ojos normales
+emocion Sad 0.2
+forma ella 100 0.2 eyebrow up L
+forma ella 100 0.2 eyebrow up R
+voz It-hurts-senpai-2
+subella 2.4 Duele, senpai... | It hurts, senpai...
+espera 0.35
+propio demonio_grunido.wav 0.8
+agarra demonio der ella RightUpperArm RightUpperArm 0 -0.02 0.10 -0.03 -0.15 -0.75 0.75 1 -1 0 0
+agarra demonio izq ella LeftUpperArm LeftUpperArm 0 0.02 0.10 -0.03 0.15 -0.75 0.75 1 1 0 0
+puno demonio der 0.55
+puno demonio izq 0.55
+espera 1.75
+// él lo ve
+luz k2
+luzh k1 yo Head -0.30 0.05 1.4 1 0.95 0.88 2.0 5
+giro_cam 4
+enfoca yo Head 5.2
+camh yo Head -0.12 0.03 0.62 33 0 0.06 0
+forma yo 100 0.1 eyebrow sad L
+forma yo 100 0.1 eyebrow sad R
+forma yo 60 0.15 eye pupil small L
+forma yo 60 0.15 eye pupil small R
+forma yo 35 0.1 pain
+espera 0.9
+// los ojos van y vienen
+forma ella -1 0 eyebrow up L
+forma ella -1 0 eyebrow up R
+luzh k1 ella Head -0.20 0.08 1.1 1 0.94 0.88 1.5 3
+giro_cam 8
+enfoca ella Head 5.6
+camh ella Head -0.16 -0.04 0.50 34 0 0.07 0
+ojos rojos
+propio latido.wav 1
+espera 0.40
+ojos normales
+espera 0.30
+ojos rojos
+emocion Crazy 0.1
+aura au ella 1.2 0.4
+propio latido.wav 1
+espera 0.60
+
+// ================= 2. el demonio sale =================
+marca demonio
+mira ella 0
+musica_vol 0 0.3
+fondo_vol 0.12 0.3
+// las velas se apagan, una por una
+giro_cam -5
+luz k1
+luzp k1 -1.0 2.6 -2.8 0.7 0.8 1 0.9 8
+luz fuego 0 0.6 0 1 0.20 0.08 0.7 4
+enfoca ella Chest 2.6
+cam -2.30 2.45 -2.9 0.05 1.45 0 47
+cam -2.05 2.30 -2.6 0.05 1.60 0 45 3.4
+agarra demonio der no
+agarra demonio izq no
+deshace demonio 1 0.5
+propio soplo.wav 0.8
+velas 4
+espera 0.20
+propio soplo.wav 0.8
+velas 3
+espera 0.18
+propio soplo.wav 0.8
+velas 2
+espera 0.16
+propio soplo.wav 0.8
+velas 1
+espera 0.14
+propio soplo.wav 1
+velas 0
+suelocolor luz 0.5 0.1 0.08
+umbra so 4.4 1 0.6
+espera 0.35
+// se eleva, y algo empieza a salirle de la espalda
+musica_juego 0.5 0.6 0 intronightmare
+propio subida.wav 0.9
+alcanza ella izq -0.62 1.62 -0.12
+alcanza ella der 0.62 1.62 -0.12
+anim ella LookingDown 0.6
+mueve ella 0 0.62 0 180 2.0
+flota ella 0.04 3
+inclina ella -18 0 9
+forma ella 100 0.7 eye close L
+forma ella 100 0.7 eye close R
+aura au ella 1.5 1
+giro_cam -7
+cam -2.75 1.80 -1.25 0 1.40 0.20 46
+cam -2.45 1.85 -1.05 0 1.95 0.30 46 2.2
+luzp k1 -2.2 0.7 0.2 1 0.36 0.26 3.0 7
+luzp k2 0.6 2.9 2.4 0.50 0.64 1 3.0 8
+pon demonio 0 -1.45 1.95 180
+inclina demonio 35 0 0
+cabeza demonio 34 0 0 0
+codo demonio der 1 0.5 -0.5
+codo demonio izq -1 0.5 -0.5
+agarra demonio der ella RightUpperArm RightUpperArm 0 0.02 0.16 -0.16 -0.1 -0.5 0.85 1 -1 0 0
+agarra demonio izq ella LeftUpperArm LeftUpperArm 0 -0.02 0.16 -0.16 0.1 -0.5 0.85 1 1 0 0
+deshace demonio 1 0
+deshace demonio 0.12 1.2 90
+mueve demonio 0 -0.55 0.95 180 2.1
+inclina demonio 14 0 10
+cabeza demonio -12 0 14 2.0
+brasas demonio 1.2 1 1.1
+sonido 1 ahhhhhhhh
+rapidas 0.4
+espera 1.9
+// el demonio ya salió: Saiko queda vacía y se desploma
+marca desmayo
+rapidas 0
+musica_vol 0.25 0.3
+propio golpe_grave.wav 0.8
+ojos normales
+forma ella 100 0.12 eye close L
+forma ella 100 0.12 eye close R
+brasas demonio 1.4 0.3 1.4
+agarra demonio der no
+agarra demonio izq no
+aura au ella 0 0.5
+flota ella 0
+inclina ella 0 0 0
+alcanza ella izq no
+alcanza ella der no
+pon ella 0 0.10 -0.30 180
+pon demonio 0 -0.10 0.95 180
+deshace demonio 0 0.3
+inclina demonio 8 0 0
+cabeza demonio 22 0 10 0.6
+codo demonio der 1 -0.15 -0.5
+codo demonio izq -1 -0.15 -0.5
+alcanza demonio der 0.85 2.10 0.55
+alcanza demonio izq -0.85 2.10 0.55
+puno demonio der 0.3
+puno demonio izq 0.3
+luz k1
+luzp k1 -1.7 1.9 -2.6 1 0.80 0.76 2.4 8
+luzp k2 1.5 3.6 -0.6 0.55 0.68 1 2.4 8
+luz fuego 0 0.5 -0.6 1 0.18 0.09 1.2 5
+giro_cam -4
+enfoca ella Chest 3.5
+cam -2.45 2.00 -3.9 0.05 1.30 -0.2 54
+cam -2.30 1.95 -3.7 0.05 1.10 -0.3 53 2.0
+desploma ella 0 0 0.12
+espera 1.75
+// él retrocede un paso
+luzh k3 yo Head -0.30 0.05 1.4 1 0.90 0.84 2.0 5
+mueve yo 1.25 0 -3.1 -22 0.7
+giro_cam 5
+enfoca yo Head 4.5
+camh yo Head 0.18 0.0 0.78 35 0 0.03 0
+forma yo 100 0.1 eyebrow sad L
+forma yo 100 0.1 eyebrow sad R
+forma yo 75 0.1 eye pupil small L
+forma yo 75 0.1 eye pupil small R
+forma yo 30 0.1 A E I
+sonido 0.9 21- (akira) 3 gasping sound-[AudioTrimmer.com] (1)
+espera 0.8
+luz k3
+// entero: se despliega sobre el cuerpo de Saiko, enorme
+marca entero
+propio golpe_grave.wav 0.8
+golpe 0.25 0.6 0.05 0.03 0.5
+velas 5 2.6 1 0.35 0.22
+suelocolor luz 1 0.2 0.12
+luz fuego 0 0.5 -0.6 1 0.16 0.07 2.6 6
+pon demonio 0 0.0 0.80 180
+mueve demonio 0 0.40 0.60 180 1.8
+inclina demonio 14 0 0
+cabeza demonio 18 0 0 0
+brasas demonio 1.5 1 1.3
+aura ad demonio 1.0 0.6 1.5 1.8 1 0.06 0.03
+codo demonio der 1 -0.15 -0.5
+codo demonio izq -1 -0.15 -0.5
+alcanza demonio der 0.98 3.05 0.55
+alcanza demonio izq -0.98 3.05 0.55
+puno demonio der 0.30
+puno demonio izq 0.30
+luzp k1 -1.4 0.7 -2.2 1 0.34 0.22 3.4 9
+luzp k2 1.7 3.8 -1.2 0.55 0.68 1 2.8 8
+giro_cam -6
+enfoca demonio Chest 2.4
+cam -1.00 1.66 -3.3 0 2.35 0.3 60
+cam -0.75 1.70 -2.6 0 2.60 0.3 60 2.4
+espera 1.1
+propio demonio_grunido.wav 1
+cabeza demonio 24 0 24 0.5
+espera 1.2
+// su cara: sonríe con todos los dientes, y empieza a llorar sangre
+marca cara
+musica_vol 0.15 0.2
+giro_cam 7
+luzp k1
+luzp k2
+espera 0.04
+luzh k1 demonio Head -0.8 -0.5 1.3 1 0.34 0.22 3.4 5
+luzh k2 demonio Head 0.9 0.5 0.9 0.60 0.72 1 2.8 5
+cabeza demonio 16 0 -14 0
+cabeza demonio 22 0 6 1.4
+enfoca demonio Head 3.6
+camh demonio Head 0.24 -0.20 1.70 40 0 0.17 0
+propio latido.wav 1
+llora demonio 1 2.0 9
+espera 1.1
+camh demonio Head -0.10 -0.16 1.16 38 0 0.13 0
+giro_cam -8
+propio demonio_voz.wav 1
+subella 3.0 ¡ESTE CUERPO ES MÍO! | THIS BODY IS MINE!
+habla demonio 1.9
+espera 1.95
+habla demonio 0
+gesto demonio grito 1 0.16
+brasas demonio 2.4 0.3 1.8
+espera 0.75
+// se le lanza encima, a matarlo
+marca salto
+musica_vol 0.6 0.1
+rapidas 0.9
+propio demonio_grito.wav 1
+luzh k1 demonio Head -0.4 -0.5 1.5 1 0.50 0.38 2.6 5
+pon demonio 0 0.20 0.85 163
+inclina demonio 10 0 0
+mueve demonio 0.35 -1.02 -0.57 163 0.34 parte
+inclina demonio 30 0 70
+cabeza demonio -24 0 0 0.3
+alcanza demonio der 0.46 3.22 0.80
+alcanza demonio izq -0.46 3.22 0.80
+puno demonio der 0
+puno demonio izq 0
+giro_cam 5
+enfoca demonio Head 3
+cam 1.05 1.55 -2.90 0.65 1.62 -1.6 64
+espera 0.40
+espera 0.75
+
+// ================= 3. sale el sol =================
+marca sol
+rapidas 0
+musica_vol 0 0.5
+fondo_vol 0.1 0.5
+luz k1
+luz k2
+luz fuego
+suelo luz
+umbra so no
+alba 0.05 0.42 3.2 5 -2.5 6.5
+aspecto 0.97 1.08 0.02
+golpe 0.5 1 0.80 0.52 0.55
+// Saiko queda tendida en el círculo, dormida
+recompone
+limpia 1
+tinte ella nagaeye 0.07 0.75 0.75 1
+ojos_blancos ella 1
+animador_de ella yo
+anim ella LayingDown 0
+pon ella 0.10 0 -0.80 0
+apoya ella 0.02 20
+mira ella 0
+mano_floja 0
+forma ella 100 0 eye close L
+forma ella 100 0 eye close R
+// sigue con la garra en alto; la luz le llega por la espalda y se da vuelta a mirarla
+pon demonio 0.30 -0.86 -0.45 168
+inclina demonio 6 0 0
+cabeza demonio -2 0 8 0
+gesto demonio grito 0.1 0.6
+brasas demonio 1.2 0.5 1.4
+aura ad demonio 0.5 1
+alcanza demonio der 0.62 3.00 0.70
+alcanza demonio izq -0.60 2.10 0.55
+luzp k1 0.9 2.8 3.4 1 0.72 0.44 2.6 8
+luzh k2 demonio Head 0.5 0.1 1.6 0.62 0.64 0.95 1.8 5
+giro_cam 0
+enfoca demonio Head 3.2
+cam 0.95 2.06 -3.10 0.26 2.12 -0.5 50
+cam 0.80 2.08 -2.80 0.26 2.16 -0.5 47 2.0
+espera 0.85
+mueve demonio 0.30 -0.86 -0.45 12 1.1
+alcanza demonio der 0.50 2.20 0.55
+espera 0.95
+// el sol en la cara, con la sangre todavía cayendo
+marca mira_sol
+luz k2
+pon demonio 0.10 -0.86 -0.20 14
+aura ad demonio 0.18 0
+ambiente 0.40 0.32 0.38
+luzp k1 0.45 2.6 1.9 1 0.80 0.64 3.4 8
+giro_cam 3
+gesto demonio grito 0 0
+gesto demonio grito 0.55 1.1
+inclina demonio 4 0 0
+cabeza demonio 4 0 0 0
+cabeza demonio -6 0 -8 1.2
+enfoca demonio Head 4.2
+camh demonio Head 0.20 -0.10 1.50 38 0 0.14 0
+espera 1.15
+// se deshace en ceniza, de cara al sol
+propio ceniza.wav 1
+propio demonio_grito.wav 0.9
+gesto demonio grito 1 0.4
+brasas demonio 3.5 0.8 2.4 1 0.62 0.38
+deshace demonio 0.30 1.1 260
+espera 1.0
+marca ceniza
+alba 0.42 0.62 3 5 -2.5 6.5
+luzp k1 0.35 2.9 2.6 1 0.80 0.62 2.2 9
+giro_cam 0
+pon demonio 0.15 -0.28 0.15 8
+cabeza demonio -10 0 -8 0
+alcanza demonio der 0.90 2.75 0.50
+alcanza demonio izq -0.90 2.75 0.50
+aura ad demonio 0 0.8
+deshace demonio 1 2.1 460
+enfoca demonio Chest 2.8
+cam -0.85 1.95 -4.3 0.12 1.50 0.2 54
+cam -0.70 2.00 -3.9 0.12 1.45 0.2 52 3.4
+espera 2.9
+
+// ================= 4. amanece =================
+marca despierta
+saca demonio
+aura au no
+aura ad no
+umbra so no
+destello rayo
+humo salida
+humo capa
+luz fuego
+luz k2
+luz k3
+luz k1
+velas 5 1 1 1 1
+suelo luz
+alba 0.62 0.62 0 5 -2.5 6.5
+aspecto 0.97 1.07 -0.10
+cuchillo 0
+ojos normales
+forma ella 100 0 eye close L
+forma ella 100 0 eye close R
+forma ella 0 0.05 naughty eyes L
+forma ella 0 0.05 naughty eyes R
+forma ella 45 0.05 eyebrow up L
+forma ella 45 0.05 eyebrow up R
+emocion Happy 0
+forma yo 0 0 eyebrow angry L
+forma yo 0 0 eyebrow angry R
+forma yo 0 0 A E I
+forma yo 80 0 eyebrow sad L
+forma yo 80 0 eyebrow sad R
+flota ella 0
+inclina ella 0 0 0
+alcanza ella izq no
+alcanza ella der no
+alcanza yo der no
+mira ella 0
+pon yo -0.1 0 -1.25 4
+mira yo 0
+// el senpai, agotado; la luz empieza a cambiarle en la cara, y la cámara gira hacia el horizonte en la misma toma
+luzh k1 yo Head 0.30 0.10 1.4 0.86 0.84 1 1.5 5
+giro_cam 2
+enfoca yo Head 5
+vuelo 0 0.46 1.98 -0.42 -0.10 2.06 -1.25 35
+vuelo 1.2 0.40 1.98 -0.50 -0.10 2.06 -1.25 33
+vuelo 2.4 0.55 2.02 -0.50 1.20 2.75 10 46
+vuelo 5.0 0.50 2.16 -0.20 1.00 2.95 10 41
+sonido 0.5 16- (akira) Heavy breathing
+espera 0.9
+forma yo 35 0.6 eyebrow sad L
+forma yo 35 0.6 eyebrow sad R
+luzh k1 yo Head 0.30 0.05 1.4 1 0.86 0.72 1.7 5
+espera 0.5
+// recién está amaneciendo
+musica cajita.wav 0.5 2.5
+enfoca 60 5
+giro_cam 0 1.2
+alba 0.62 0.95 3
+espera 2.9
+// después de un momento, Saiko abre los ojos: son los de antes
+marca ojos
+alba 0.95 0.95 0
+luz k1
+pon yo 1.25 0 -1.0 270
+giro_cam -4
+luzh k1 ella Head -0.15 1.0 -0.1 1 0.90 0.80 1.05 5
+enfoca ella Head 4
+camh ella Head 0.02 1.05 0.26 32 0 0.02 -0.02
+espera 1.1
+giro_cam 4
+enfoca ella Head 5
+camh ella Head -0.02 0.64 0.16 36 0 0.04 -0.05
+espera 0.6
+forma ella 0 0.7 eye close L
+forma ella 0 0.7 eye close R
+espera 0.7
+sonido 1 Ah Senpai 2-
+habla ella 1.1
+subella 1.7 Ah... ¿senpai? | Ah... senpai?
+espera 1.7
+apoya ella no
+animador_de ella suyo
+pon yo -0.1 0 -1.25 4
+peso ella 1 0
+anim ella WeakenedLoop 0
+pon ella 0 0 0 180
+mira_max ella 60
+miraa ella yo 1
+// le da la mano y la ayuda a levantarse
+marca levanta
+luz k1
+luzp k1 1.4 2.0 -3.2 1 0.88 0.78 1.2 9
+luzp k2 0.6 2.6 2.6 1 0.66 0.40 1.8 8
+mira_max yo 40
+miraa yo ella 1
+giro_cam -3
+enfoca ella Chest 3.2
+cam 1.95 1.62 -2.85 -0.02 1.35 -0.4 44
+cam 1.65 1.70 -2.65 -0.02 1.60 -0.5 42 2.8
+alcanza yo der 0.05 1.30 0.45
+alcanza ella izq 0.05 1.30 0.42
+espera 0.5
+forma ella -1 0 eyebrow up L
+forma ella -1 0 eyebrow up R
+anim ella Locomotion 1.2
+mueve ella 0 0 -0.25 184 1.4
+espera 1.7
+// y la abraza, con el sol saliendo detrás
+marca abrazo
+alcanza yo der no
+alcanza ella izq no
+mira ella 0
+mira yo 0
+luz k1
+luz k2
+pon yo -0.46 0 0 90
+pon ella 0.40 0 0 270
+anim yo Locomotion 0
+valor yo speed 0
+anim ella Locomotion 0
+valor ella speed 0
+mueve yo -0.19 0 0 90 0.75
+mueve ella 0.19 0 0 270 0.75
+codo yo der 1 -0.35 -0.1
+codo yo izq -1 -0.35 -0.1
+codo ella der 1 -0.6 -0.1
+codo ella izq -1 -0.6 -0.1
+dedos yo 0.5
+dedos ella 0.5
+agarra yo der ella Chest Chest 0 0.115 0.13 0.075 -0.93 0.15 -0.10 0 0 1 0
+agarra yo izq ella Chest Chest 0 -0.115 -0.06 0.075 0.93 0.15 -0.10 0 0 1 0
+agarra ella der yo Spine Chest 0.6 0.130 0.04 0.07 -0.93 0.25 -0.10 0 0 1 0
+agarra ella izq yo Spine Chest 0.6 -0.130 -0.07 0.07 0.93 0.25 -0.10 0 0 1 0
+tuerce ella Spine 5 0 0 0.8
+tuerce ella Neck 0 26 -8 0.8
+tuerce ella Head -8 24 -10 0.8
+tuerce yo Spine 5 0 0 0.8
+tuerce yo Neck 6 -22 8 0.8
+tuerce yo Head 6 -24 8 0.8
+giro_cam 0
+enfoca ella Head 2.6
+luzp k1 0 1.9 -2.6 1 0.80 0.74 0.8 7
+cam 0.35 1.80 -3.0 0.12 1.80 0 40
+cam 0.20 1.82 -2.3 0.10 1.84 0 38 3.4
+espera 0.6
+sonido 1 What was it b-
+habla ella 1.8
+subella 2.2 ¿Qué... qué fue lo que pasó? | What... what happened?
+espera 2.3
+// los dos, con la luz de la mañana en la cara
+marca abrazo2
+luz k1
+luzp k1 0.3 2.1 2.4 1 0.82 0.62 1.0 7
+giro_cam 3
+enfoca ella Head 5
+cam 0.42 1.88 1.95 -0.02 1.80 0 33
+cam 0.30 1.90 1.65 -0.02 1.84 0 31 4.2
+forma ella 100 0.4 eye close L
+forma ella 100 0.4 eye close R
+forma ella 70 0.2 eyebrow up L
+forma ella 70 0.2 eyebrow up R
+forma yo 100 0.5 eye close L
+forma yo 100 0.5 eye close R
+forma yo 55 0.5 Smile
+habla yo 1.0
+sub 1.7 Ya pasó todo. | It's all over now.
+espera 1.6
+sonido 1 Thank-youuu-senpai
+habla ella 1.5
+subella 2.2 Gracias, senpai. | Thank you, senpai.
+espera 2.4
+tapa blanca 1 0.9
+espera 1.0
+// se sueltan (ya no se ve)
+agarra yo der no
+agarra yo izq no
+agarra ella der no
+agarra ella izq no
+codo yo der no
+codo yo izq no
+codo ella der no
+codo ella izq no
+dedos yo 0
+dedos ella 0
+tuerce ella Spine 0 0 0
+tuerce ella Neck 0 0 0
+tuerce ella Head 0 0 0
+tuerce yo Spine 0 0 0
+tuerce yo Neck 0 0 0
+tuerce yo Head 0 0 0
+forma yo -1 0 eye close L
+forma yo -1 0 eye close R
+forma ella -1 0 eyebrow up L
+forma ella -1 0 eyebrow up R
+luz k2
+
+// ================= 5. una estudiante como todas =================
+marca normal
+luz k1
+forma ella -1 0 eye close L
+forma ella -1 0 eye close R
+alcanza yo der no
+alcanza ella izq no
+hora dia
+aspecto 1.02 1.10 0.42
+ambiente 0.56 0.64 0.84
+uniforme yo
+propio campana.wav 0.5
+fondo colegio.wav 0.7 0.6
+escena 22 4 34 90
+abre 4 1 6.1 1.6
+forma elisa 100 0.01 Smile
+forma elisa 60 0.01 eyebrow up L
+forma elisa 60 0.01 eyebrow up R
+luz pasillo 0.2 2.9 -0.4 1.0 0.97 0.92 0.45 6
+luzp k1 1.2 2.3 -7.5 1 0.96 0.90 1.3 22
+emocion Happy 0
+mira_max ella 40
+mira_max elisa 40
+pon ella 0.5 0 0 235
+valor ella turn 0
+peso ella 1 1
+anim ella canyouhelp 0 1
+pon a1 -0.55 0 0.6 120
+peso a1 1 1
+anim a1 DoYouWant 0 1
+miraa ella a1 0.7
+// Asuki llega caminando por el pasillo
+pon elisa -1.15 0 -2.7 20
+anim elisa Locomotion 0
+valor elisa turn 1
+ritmo elisa 1.35
+mueve elisa -0.35 0 -0.55 20 1.55
+pon b1 -2.3 0 5.5 180
+valor b1 speed 4
+mueve b1 -2.6 0 -3.5 180 6.4
+pon b3 2.2 0 1.8 0
+valor b3 speed 4
+mueve b3 3.9 0 6.1 24 3.6
+pon b4 3.3 0 1.4 270
+pon yo 0.2 0 -7 0
+mira yo 0
+valor yo speed 0
+giro_cam -3
+enfoca ella Chest 2.4
+cam 1.95 1.70 -2.9 -0.1 1.35 0 48
+cam 1.55 1.65 -2.5 -0.05 1.42 0 45 3
+tapa blanca 0 0.7
+espera 1.35
+valor elisa turn 0 0.15
+ritmo elisa 1
+mueve elisa -0.35 0 -0.45 55 0.3
+peso elisa 1 1
+anim elisa Excited 0.15 1
+salto elisa 0.10 0.34 2
+miraa elisa ella 0.8
+miraa ella elisa 0.8
+luzp k1
+luzh k1 elisa Head -0.10 0.0 1.35 1 0.96 0.90 1.25 5
+giro_cam 4
+enfoca elisa Head 4
+camh elisa Head -0.30 0.02 0.95 37 0 -0.02 0
+habla elisa 1.2
+propio chica_hola.wav 1
+sub 1.8 ¡Saiko! ¡Buenos días! | Saiko! Good morning!
+espera 0.12
+luzh k1 elisa Head -0.10 0.0 1.35 1 0.96 0.90 1.25 5
+espera 1.48
+luzh k1 ella Head 0.30 0.12 1.35 1 0.96 0.90 1.7 5
+giro_cam -5
+enfoca ella Head 4.5
+camh ella Head 0.28 0.02 0.72 36 0 0.04 0
+voz Goodmorning
+subella 2 ¡Buenos días! | Good morning!
+espera 1.9
+// lo ve al fondo del pasillo, y le sonríe
+miraa ella yo 0.9
+mueve ella 0.5 0 0 200 0.6
+espera 0.8
+forma ella 100 0.3 eye close L
+forma ella 100 0.3 eye close R
+espera 0.8
+// él también
+luz k1
+ambiente 0.72 0.77 0.90
+giro_cam 4
+enfoca yo Head 5
+camh yo Head -0.16 0.03 0.68 34 0 0.06 0
+forma yo 60 0 eyebrow sad L
+forma yo 60 0 eyebrow sad R
+forma yo 25 0 Smile
+forma yo 75 0.4 Smile
+espera 1.4
+// detrás de él
+ambiente 0.56 0.64 0.84
+forma ella -1 0 eye close L
+forma ella -1 0 eye close R
+luz k1
+luzp k1 0.9 2.4 -5.5 1 0.96 0.90 0.8 16
+pon yo 0.25 0 -4.6 0
+giro_cam 0
+enfoca ella Chest 2.2
+cam 0.95 1.95 -6.2 0.2 1.55 0 44
+cam 1.05 2.05 -7.4 0.2 1.60 0 42 8
+espera 1.2
+tapa negra 0.5 1
+bajada_y -80
+titulo 5.5 LIBERADA | SET FREE
+bajada El demonio se fue. Saiko volvió a ser una estudiante como todas. | The demon is gone. Saiko is just an ordinary student again.
+espera 3
+tapa negra 1 1.6
+musica_vol 0 2.2
+fondo_vol 0 2
+espera 2.6
+marca fin
+menu
