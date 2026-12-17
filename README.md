@@ -2,6 +2,10 @@
 
 Eleven mods for **Saiko no sutoka** by Angel (Chile), with three new endings. Each one works on its own; install as many as you like. English and Spanish.
 
+![Complete Pack](images/complete-pack.png)
+
+**Want everything? Download the [Complete Pack](https://github.com/gitAngelHub123/SaikoNoSutoka-Mods/releases/download/v1.0.0/SaikoCompletePack_v1.0.0.zip):** all 11 mods in one zip. You can turn each one on or off from the MODS page of the main menu.
+
 ![Black Safe + Police Ending](images/police.png)
 ![Exorcist Ending](images/exorcist.png)
 
@@ -18,6 +22,7 @@ Eleven mods for **Saiko no sutoka** by Angel (Chile), with three new endings. Ea
 | 9 | **Running Shoes** 1.0.0 | The shoes now make you run 30% faster | [zip](https://github.com/gitAngelHub123/SaikoNoSutoka-Mods/releases/download/v1.0.0/SaikoRunningShoes_v1.0.0.zip) | [SaikoShoes](src/SaikoShoes) |
 | 10 | **Raining Stars** 1.0.0 | A meteor shower over the school | [zip](https://github.com/gitAngelHub123/SaikoNoSutoka-Mods/releases/download/v1.0.0/SaikoRainingStars_v1.0.0.zip) | [SaikoStars](src/SaikoStars) |
 | 11 | **Exorcist Ending** 1.0.0 | Five candles, a pentagram and a demon to cast out | [zip](https://github.com/gitAngelHub123/SaikoNoSutoka-Mods/releases/download/v1.0.0/SaikoExorcistEnding_v1.0.0.zip) | [SaikoExorcist](src/SaikoExorcist) |
+| | **Complete Pack** 1.0.0 | All 11 mods in one download | [zip](https://github.com/gitAngelHub123/SaikoNoSutoka-Mods/releases/download/v1.0.0/SaikoCompletePack_v1.0.0.zip) | all of the above |
 
 ## Install
 1. Install MelonLoader 0.7.3 on **Saiko no sutoka.exe** and start the game once. Get it here: [MelonLoader](https://github.com/LavaGang/MelonLoader/releases).
